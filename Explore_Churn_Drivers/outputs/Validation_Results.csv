@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,,Dataset loaded successfully: 160 records and 6 columns,PASS,Test 1 output in Jupyter Notebook
+T02,Missing or empty input,,Missing file detected correctly,PASS,Test 2 output in Jupyter Notebook
+T03,Constraint violation,,Missing required column detected: churn,PASS,Test 3 output in Jupyter Notebook
